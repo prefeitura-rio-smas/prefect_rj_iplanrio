@@ -5,7 +5,7 @@ description = "Pipeline Salesforce Data Cloud (Agentforce, Messaging, eventos Wh
 dependencies = [
     "prefect_rj_iplanrio",
     "google-cloud-bigquery>=3.11.0",
-    "prefect==3.4.9",
+    "prefect==3.9.0",
     "prefect-docker>=0.6.5",
     "requests>=2.31.0",
     "pandas>=2.0.0",
